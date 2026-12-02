@@ -1,0 +1,11 @@
+project: savantenvs/colmap
+target: fuzz_database
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_database/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_database
+    libfuzzer: true
+    timeout: 10
+    # synthetic.db seed is 98304 bytes, a SQLite file that only parses whole; Mayhem's default cap is 8192
+    max_length: 262144

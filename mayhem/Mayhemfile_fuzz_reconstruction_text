@@ -1,0 +1,9 @@
+project: savantenvs/colmap
+target: fuzz_reconstruction_text
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_reconstruction_text/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_reconstruction_text
+    libfuzzer: true
+    timeout: 10

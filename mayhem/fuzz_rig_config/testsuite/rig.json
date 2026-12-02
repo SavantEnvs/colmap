@@ -1,0 +1,10 @@
+[
+  {
+    "cameras": [
+      {"image_prefix": "left/", "ref_sensor": true},
+      {"image_prefix": "right/", "cam_from_rig_rotation": [1, 0, 0, 0],
+       "cam_from_rig_translation": [0.1, 0, 0],
+       "camera_model_name": "PINHOLE", "camera_params": [500, 500, 320, 240]}
+    ]
+  }
+]
