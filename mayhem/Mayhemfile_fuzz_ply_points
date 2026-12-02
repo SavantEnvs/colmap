@@ -1,0 +1,9 @@
+project: savantenvs/colmap
+target: fuzz_ply_points
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ply_points/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ply_points
+    libfuzzer: true
+    timeout: 10

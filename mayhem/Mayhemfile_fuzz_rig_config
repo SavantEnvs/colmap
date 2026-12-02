@@ -1,0 +1,9 @@
+project: savantenvs/colmap
+target: fuzz_rig_config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rig_config/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_rig_config
+    libfuzzer: true
+    timeout: 10

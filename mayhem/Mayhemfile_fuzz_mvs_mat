@@ -1,0 +1,9 @@
+project: savantenvs/colmap
+target: fuzz_mvs_mat
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_mvs_mat/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mvs_mat
+    libfuzzer: true
+    timeout: 10
